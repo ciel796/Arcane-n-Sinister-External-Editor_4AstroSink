@@ -1,30 +1,38 @@
-# MikuMikuWorld4AstroSink 0.796.1
+# Whatchamacallit World 4 AstroSink 0.796.2
 
-## Changes from 0.796.0 to 0.796.1
+## Changes from 0.796.0 to 0.796.2
 
 ### Editing and timeline
 
-- Added the “Show beat subdivision numbers” toggle; integer measure numbers remain visible.
-- Insert Blank Measures now opens at a stable size and its division list is drawn above the modal.
-- The first-level context menu arranges Ease / Relay Type / Flick Type / Hold Type two per row in compact fixed-width cells; their submenus remain ordinary lists.
-- Splitting a normal hold now hides the first segment's tail and the new segment's head; Guide holds stay Guide.
-- Hi-Speed, Note Speed, BPM and SE values use clean decimals; SUS writes `81.7`, not `81.69999969`.
-- Overlap display now shows “Overlap: N locations” at the top-left and lists the exact stack on hover: normal Tap, critical Tap, Flick, Trace, hold head/tail, relay and Guide, with an `overlapped` suffix.
-- Added Format Copy (`Ctrl+Shift+C`): copies notes plus Hi-Speed and SE events in their tick range.
-- Hi-Speed/SE paste uses moving ghost boxes with dashed connectors and commits on click; same-tick events are overwritten.
-- Speed-only and SE-only paste use the same ghost-and-confirm flow.
-- Hi-Speed/SE box selection covers every off-screen event in the tick range.
+- Added the “Show beat subdivision numbers” toggle; integer measure numbers stay visible, so I no longer lose the node position while fine-tuning 1920 charts. (Absolutely leading!)
+- Blank measures can now be inserted; only you define your insert, and non-integer measures are freely configurable. Insert me too. (Absolutely leading!)
+- Hi-Speed/SE paste uses ghost boxes and dashed connectors, follows the drop point and commits on click; same-tick events are overwritten. Ctrl and Z key lifespans greatly extended. (Absolutely leading!)
+- Speed-only and SE-only paste use the same ghost-and-confirm flow and support selecting off-screen events. Ctrl and mouse-wheel lifespans greatly extended. (Absolutely leading!)
+- Added logarithmic axis zoom, trading left-mouse-button lifespan for mouse-wheel lifespan and joining the Ctrl Protection Association.
+- Hi-Speed, Note Speed, BPM and SE values use correct decimals; for example S?S writes 81.7 instead of 81.69999969. It just could not pass the robot verification. (Old bug, newly fixed)
+- Overlap display now shows “Overlap: N locations” at the top-left and lists the exact stack on hover, so attending parc no longer costs extra fried eyes. (Original craftsmanship; thanks to the whatchamacallit.com creator)
+- Added Format Copy `Ctrl+Shift+C`: copies notes plus Hi-Speed and SE events in their tick range. (Original craftsmanship; thanks to the Whatchamacallit World 5.x creator)
+- Hold/Guide conversion is supported and ignores all hold node types. (Original craftsmanship; thanks to the Whatchamacallit World 5.x creator)
+- Rebuilt and simplified the context menu: the Ease / Relay Type / Flick / Hold entries are two per row in compact fixed-width cells; second-level menus are plain lists again. The bloated context menu ends here! (User friendly)
+- Splitting a normal Hold now sets the first segment's tail and the new segment's head to Hidden. The long-hold hidden-type button is officially retired. Tail judgement, easy to delete. Hahahaha, delete delete. (User friendly)
+- Updated the 192 measure line; the 1920 line uses the 192 line, with slightly higher brightness. (User friendly)
 
 ### Preview
 
-- The information panel supports a custom/hidden title, full-frame color and alpha, six difficulty presets plus custom difficulty and Transparent, and horizontal/vertical resizing.
-- Value colors restored: time white, scaled time orange, signature yellow, BPM green, speed red, SE cyan.
-- Optional FEVER and skill effects; skill level defaults to 4.
-- Backgrounds support images and videos with millisecond offset and brightness. Before/after/failed video shows black; the opening is unaffected.
-- Opening credits remain Japanese; the tag band is taller and text-width aware; grid lines are slightly brighter.
+- The information panel supports a hidden/custom title, full-frame color and alpha, six difficulty presets plus custom difficulty and Transparent, and horizontal/vertical resizing. (Absolutely leading!)
+- Optional FEVER / skill effects; skill level defaults to 4. (Temporarily a bit buggy)
+- Backgrounds support images and videos, with millisecond offset and brightness. Before the video starts, after it ends, or on failure, the background is black; the opening is unaffected. (Temporarily a bit buggy. Video and preview optimization will get a dedicated pass later. Do not use video export yet unless you accept a background MV at roughly 10 fps or less.)
 
 ### Video export and project
 
-- Official export supports background video, info panel, FEVER/skill effects, fades, measure ranges and ALL PERFECT controls.
-- Project renamed to `MikuMikuWorld4AstroSink`, version 0.796.1.
-- The release excludes source, PDBs, autosaves and local configuration.
+- Official video export supports background video, information panel, FEVER/skill effects, fades (temporarily a bit buggy), measure ranges and ALL PERFECT controls. (Absolutely leading!)
+- Version updated to 0.796.2. (796 signature)
+
+Everything above was generated by AI.
+
+## Known issues
+
+- I am lazy and have not imported the official fever and skill-effect assets yet (mainly because I cannot be bothered to look through more than 2,800 image.png files with those awful names). Do not use them for now; I will fix it later.
+- Non-1920-factor measure lines have a calculation bug. For example, 98 division currently displays 103 measure lines. This is difficult; it may not be fixed, so prefer 1920-compatible divisions.
+- Other user-friendly display / feature / bug reports -> issue.
+- Some parts are not open-sourced; ask me on QQ for source.

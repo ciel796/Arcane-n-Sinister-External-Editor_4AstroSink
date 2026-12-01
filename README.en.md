@@ -1,6 +1,6 @@
-# MikuMikuWorld4AstroSink 0.796.1
+﻿# MikuMikuWorld4AstroSink 0.796.2
 
-MikuMikuWorld4AstroSink is a chart editor, live preview and video-export tool for Project SEKAI custom charts, based on MikuMikuWorld. This release consolidates every change made between **0.796.0 and 0.796.1**.
+MikuMikuWorld4AstroSink is a chart editor, live preview and video-export tool for Project SEKAI custom charts, based on MikuMikuWorld. This release consolidates every change made between **0.796.0 and 0.796.2**.
 
 - Releases: https://github.com/ciel796/Arcane-n-Sinister-External-Editor_4AstroSink/releases
 - Platform: Windows x64, portable, no installer
@@ -8,13 +8,13 @@ MikuMikuWorld4AstroSink is a chart editor, live preview and video-export tool fo
 
 ## Download and run
 
-1. Download `MikuMikuWorld4AstroSink-v0.796.1-win64.zip`.
+1. Download `MikuMikuWorld4AstroSink-v0.796.2-win64.zip`.
 2. Extract it to any folder. Keep `res`, `ffmpeg.exe` and the runtime DLLs.
 3. Run `MikuMikuWorld4AstroSink.exe`.
 
 `ffmpeg.exe` is required for official video export and background-video decoding and must not be deleted.
 
-## Changes from 0.796.0 to 0.796.1
+## Changes from 0.796.0 to 0.796.2
 
 ### Opening and visuals
 
@@ -40,6 +40,8 @@ MikuMikuWorld4AstroSink is a chart editor, live preview and video-export tool fo
   - Speed-only and SE-only paste use the same ghost-and-confirm flow.
   - Normal `Ctrl+C` / `Ctrl+V` behavior is unchanged.
 - Hi-Speed/SE box selection now walks every event in the tick range instead of only the controls currently visible on screen. Scrolling no longer prevents selecting off-screen events.
+- Overlapping different-colour Holds where both have judgement points, one has a head judgement and the other does not, show a judgement-invalidation warning.
+- Holds at high speed (>50) with a Trace head or no head/tail judgement show a possible judgement-loss warning.
 
 ### Preview information panel
 
@@ -79,7 +81,7 @@ MikuMikuWorld4AstroSink is a chart editor, live preview and video-export tool fo
 ### Project and release
 
 - Project name, window title, EXE metadata and CMake project are now `MikuMikuWorld4AstroSink`.
-- Version 0.796.1.
+- Version 0.796.2.
 - The release contains only runtime files: EXE, runtime DLLs, `ffmpeg.exe`, `res`, licenses and documentation. It does **not** contain source code, PDBs, autosaves or local configuration.
 - Old `MikuMikuWorld4SS` executables and naming were removed.
 
@@ -99,7 +101,7 @@ MikuMikuWorld4AstroSink is a chart editor, live preview and video-export tool fo
 
 ## Release package
 
-- File: `MikuMikuWorld4AstroSink-v0.796.1-win64.zip`
+- File: `MikuMikuWorld4AstroSink-v0.796.2-win64.zip`
 - Contains: `MikuMikuWorld4AstroSink.exe`, runtime DLLs, `ffmpeg.exe`, `res`, `Licenses`, README and release notes.
 - Does not contain: source code, PDBs, `autosave`, `library` or a local `app_config.json`.
 

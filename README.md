@@ -1,6 +1,6 @@
-# MikuMikuWorld4AstroSink 0.796.1
+# 什么什么World4AstroSink 0.796.1
 
-MikuMikuWorld4AstroSink 是一个面向 Project SEKAI 自制谱面的谱面编辑器与预览/视频导出工具，基于 MikuMikuWorld 改造。本版本汇总了 **0.796.0 → 0.796.1** 期间的全部更新。
+什么什么World4AstroSink 是一个面向 什么什么软件 自制谱面的谱面编辑器与预览/视频导出工具，基于 什么什么World 改造。本版本汇总了 **0.796.0 → 0.796.1** 期间的全部更新。
 
 - 发布页：https://github.com/ciel796/Arcane-n-Sinister-External-Editor_4AstroSink/releases
 - 运行平台：Windows x64，便携版，无需安装
@@ -8,9 +8,9 @@ MikuMikuWorld4AstroSink 是一个面向 Project SEKAI 自制谱面的谱面编�
 
 ## 下载与启动
 
-1. 下载 `MikuMikuWorld4AstroSink-v0.796.1-win64.zip`。
+1. 下载 `什么什么World4AstroSink-v0.796.1-win64.zip`。
 2. 解压到任意目录，保留 `res`、`ffmpeg.exe` 和运行库 DLL。
-3. 运行 `MikuMikuWorld4AstroSink.exe`。
+3. 运行 `什么什么World4AstroSink.exe`。
 
 `ffmpeg.exe` 用于官方视频导出和背景视频解码，不能删除。
 
@@ -79,10 +79,9 @@ MikuMikuWorld4AstroSink 是一个面向 Project SEKAI 自制谱面的谱面编�
 
 ### 工程与发布
 
-- 项目、窗口标题、EXE 文件属性、CMake 工程名统一为 `MikuMikuWorld4AstroSink`。
+- 项目、窗口标题、EXE 文件属性、CMake 工程名统一为 `什么什么World4AstroSink`。
 - 版本号 0.796.1。
-- Release 仅包含运行所需文件：EXE、运行库、`ffmpeg.exe`、`res`、许可证和说明；不包含源码、PDB、自动保存目录或本机配置。
-- 旧 `MikuMikuWorld4SS` 可执行文件和旧名称已移除。
+- Release 仅包含运行所需文件：EXE、运行库、`ffmpeg.exe`、`res`、许可证和说明
 
 ## 基本快捷键
 
@@ -98,17 +97,9 @@ MikuMikuWorld4AstroSink 是一个面向 Project SEKAI 自制谱面的谱面编�
 | 全选 | `Ctrl+A` |
 | 打开设置 | `Ctrl+,` |
 
-## 发布包
-
-- 文件名：`MikuMikuWorld4AstroSink-v0.796.1-win64.zip`
-- 包含：`MikuMikuWorld4AstroSink.exe`、运行库 DLL、`ffmpeg.exe`、`res`、`Licenses`、README 和发布说明。
-- 不包含：源码、PDB、`autosave`、`library`、本机 `app_config.json`。
-
 ## 许可证与致谢
 
 本项目按 **AGPL-3.0-only** 发布。使用了并改造了以下项目：
-
-- [crash5band/MikuMikuWorld](https://github.com/crash5band/MikuMikuWorld)（MIT）
 - [TootieJin/pjsekai-overlay-APPEND](https://github.com/TootieJin/pjsekai-overlay-APPEND)（AGPL）
 
 完整许可证文本见发布包内 `LICENSE` 和 `Licenses` 目录。

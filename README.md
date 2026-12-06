@@ -8,7 +8,7 @@ MikuMikuWorld4AstroSink 是一个面向 Project SOOI 自制谱面的闭源谱面
 
 ## 下载与启动
 
-1. 下载 `MikuMikuWorld4AstroSink-v0.796.2-win64.zip`。
+1. 下载 `MikuMikuWorld4AstroSink-v1.0.1-win64.zip`。
 2. 解压到任意目录，保留 `res`、`ffmpeg.exe` 和运行库 DLL。
 3. 运行 `MikuMikuWorld4AstroSink.exe`。
 
@@ -16,7 +16,7 @@ MikuMikuWorld4AstroSink 是一个面向 Project SOOI 自制谱面的闭源谱面
 
 ## 发布包
 
-- 文件名：`MikuMikuWorld4AstroSink-v0.796.2-win64.zip`
+- 文件名：`MikuMikuWorld4AstroSink-v1.0.1-win64.zip`
 
 ## 许可证与致谢
 

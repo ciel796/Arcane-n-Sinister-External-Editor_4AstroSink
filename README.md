@@ -1,6 +1,6 @@
-﻿# MikuMikuWorld4AstroSink 0.796.3.1
+﻿# MikuMikuWorld4AstroSink 1.0.1
 
-MikuMikuWorld4AstroSink 是一个面向 Project SEKAI 自制谱面的闭源谱面编辑器与预览/视频导出工具，基于 MikuMikuWorld 改造。
+MikuMikuWorld4AstroSink 是一个面向 Project SOOI 自制谱面的闭源谱面编辑器与预览/视频导出工具，基于 MikuMikuWorld 改造。
 
 - 发布页：https://github.com/ciel796/Arcane-n-Sinister-External-Editor_4AstroSink/releases
 - 运行平台：Windows x64，便携版，无需安装
